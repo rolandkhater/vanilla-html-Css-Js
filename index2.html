@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+	<link rel="icon" type="image/x-icon" href="R.png" />
+	<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+	<link rel="stylesheet" href="stylesh.css" />
+
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link
+		href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Playwrite+NZ+Guides&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+		rel="stylesheet">
+</head>
+
+<body>
+
+	<!--this is the navigation bar-->
+
+
+	<div class="nav-main-wrap">
+
+		<div class="nav" id="nav">
+			<div class="top">
+				<button class="sidebt">
+					<img src="ice.png" class="sidelogo" />
+				</button>
+				<button class="sidebt">
+					<img src="eye.png" class="sidelogo" />
+					<p class="sidetext">Seen</p>
+				</button>
+				<button class="sidebt">
+
+					<img src="curs.png" class="sidelogo" />
+					<p class="sidetext">Chosen</p>
+				</button>
+				<button class="sidebt">
+
+					<img src="stat.png" class="sidelogo" />
+					<p class="sidetext">Growing</p>
+				</button>
+
+			</div>
+			
+			<div class="midnav">
+				<button type="button" class="toggle-btn" id="togglebtn">
+					<img src="right.png" alt="expand" class="tugl">
+				</button>
+			</div>
+			
+
+			<div class="bot">
+				<button class="sidebt">
+
+					<img src="settings.png" />
+					<p class="sidetext">Settings</p>
+				</button>
+			</div>
+		</div>
+		<div class="main">
+			
+			<!--this is the header-->
+
+
+			<div class="header">
+				<div>
+					<a href="roly.html" id="ar" class="button1">
+						<img src="back.png" />
+					</a>
+					<p class="cr" id="font">Create a post</p>
+				</div>
+
+				<div>
+					<button type="button" class="publish">
+						Publish
+						<img src="down.png" />
+					</button>
+				</div>
+			</div>
+
+
+			<!--this is the container-->
+
+
+			<div class="container">
+
+
+
+				<!--frame 1-->
+
+				<div class="frame1">
+
+					<p class="test">Post Details<img src="star.png" class="mid" /></p>
+					<br><br>
+					<div class="post-buttons">
+						<p class="font2">Post type:</p>
+
+						<button type="button" class="button1">
+							<img src="moon.png">
+							Update Post
+						</button>
+
+						<button type="button" class="button1">
+							<img src="calender.png">
+							Event Post
+						</button>
+
+						<button type="button" class="button1">
+							<img src="offer.png">
+							Offer Post
+						</button><br><br>
+					</div>
+					<div class="imagef">
+
+						<img src="image.png" id="logo" class="cr">
+						<p class="back">Add image</p>
+						<br>
+						<img src="lebanon.avif" class="image-upload" /><br><br>
+					</div>
+
+
+					<input type="text" id="Event" name="Event" placeholder="Event Title*"><br><br>
+
+					<input type="text" id="sDate" placeholder="Start Date*" onfocus="this.type='date'"
+						onblur="if(!this.value)this.type='text'"><br><br>
+
+					<input type="text" id="sTime" placeholder="Start Time" onfocus="this.type='time'"
+						onblur="if(!this.value)this.type='text'"><br><br>
+
+					<input type="text" id="eDate" placeholder="End Date*" onfocus="this.type='date'"
+						onblur="if(!this.value)this.type='text'"><br><br>
+
+					<input type="text" id="eTime" placeholder="End Time" onfocus="this.type='time'"
+						onblur="if(!this.value)this.type='text'"><br><br>
+
+					<textarea id="eDetails" name="eDatails" placeholder="Event Details"></textarea><br>
+
+					<p class="char">0/1500 characters</p><br>
+
+					<input type="text" id="Add" name="Add" placeholder="Add A Button"><br><br>
+
+					<input type="text" id="Link" name="Link" placeholder="Link For Your Button"><br><br>
+				</div>
+
+
+				<!--combo-->
+
+
+				<div class=combo>
+
+
+					<!--frame2-->
+
+					<div class="frame2">
+						<p class="test">Share Your Post<img src="star.png" class="mid" /></p>
+
+						<p class="font1">Select social platforms to start sharing:</p>
+
+						<button type="button" class="button2">
+							<img src="google.png">
+						</button>
+						<p class="cr"> 0 locations connected</p>
+						<br><br>
+
+						<button type="button" class="button2">
+							<img src="facebook.png">
+						</button>
+						<p class="cr"> 0 brands connected</p>
+						<br><br>
+
+						<button type="button" class="button2">
+							<img src="twitter.png">
+						</button>
+						<p class="cr"> 0 pages connected</p>
+						<br><br>
+					</div>
+
+
+
+					<!--frame3-->
+
+
+
+					<div class="frame3">
+						<p id="prev">Preview</p>
+
+						<button type="button" class="button3">
+							<img src="google.png">
+						</button>
+
+						<button type="button" class="button3">
+							<img src="facebook.png">
+						</button>
+
+						<button type="button" class="button3">
+							<img src="twitter.png">
+						</button>
+
+						<p>Start editing to see the preview</p>
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+	<script src="myjava.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,18 @@
+<!Doctype html>
+<html>
+<title>
+	post details
+</title>
+<body>
+<h2>Post Details</h2>
+<img src=star.png>
+
+<p>Post type:</p>
+
+<button type="button">
+	<img src="moon.jpg">
+	update post
+	</button>
+
+</body>
+</html>
